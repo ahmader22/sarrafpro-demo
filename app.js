@@ -714,6 +714,7 @@ function renderDashboard() {
     </div>` : tableEmpty('receipt', 'هنوز حواله‌ای ثبت نشده', 'برای شروع، اولین حواله را ثبت کنید.');
 
   return `
+    <div class="page-head"><div><h2>داشبورد حواله‌داری منصور</h2></div></div>
     <div class="demo-banner">${icon('info', 17)}<span>این یک نسخه نمایشی است؛ تمام اطلاعات فقط در همین مرورگر ذخیره می‌شود و برنامه بدون اینترنت هم کار می‌کند.</span></div>
     <div class="kpis">
       <div class="card kpi">
